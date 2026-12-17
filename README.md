@@ -12,7 +12,7 @@ A short English recipe for a luxury vanilla-coffee room scent made only from ord
 python3 main.py
 ```
 
-This writes the recipe (770 characters) to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set).
+This writes the recipe (794 characters) to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set).
 
 ---
 

@@ -15,7 +15,7 @@ Ingredients: 500 ml water; 2 tbsp finely ground dark-roast coffee; 1 vanilla bea
 
 Method: 1. Pour the water into a small saucepan. 2. Stir in the coffee, sugar, cinnamon, cardamom, orange peel and cloves; lay the vanilla bean on top. 3. Warm on low heat until just simmering — never boil. 4. Simmer gently for 20 minutes, topping up with hot water. 5. Rest on a heatproof mat to perfume the room up to 2 hours; reheat to refresh.
 
-Scent: warm espresso softened by creamy vanilla, lifted by cinnamon and cardamom spice and a bright whisper of orange — a quiet café at dusk, in your own kitchen. Room scent only; never apply to skin."""
+Scent: warm espresso softened by creamy vanilla, lifted by cinnamon and cardamom spice and a bright whisper of orange — a quiet café at dusk, in your own kitchen. Room scent only; never apply to skin, never leave unattended."""
 
 
 def main() -> None:
